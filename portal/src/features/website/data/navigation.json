@@ -1,0 +1,222 @@
+[
+  {
+    "label": "Цэцэг",
+    "href": "/collections/flowers",
+    "groups": [
+      {
+        "label": "Зориулалтаар",
+        "href": "/collections/flowers",
+        "links": [
+          {
+            "label": "Баяр хүргэе",
+            "href": "/collections/congratulations-flowers"
+          },
+          {
+            "label": "Төрсөн өдөр",
+            "href": "/collections/birthday-flowers"
+          },
+          {
+            "label": "Хайртай шүү",
+            "href": "/collections/anniversary-flowers"
+          },
+          {
+            "label": "Шинэ хүн",
+            "href": "/collections/new-baby-flowers"
+          },
+          {
+            "label": "Баярлалаа",
+            "href": "/collections/thank-you-flowers"
+          },
+          {
+            "label": "Эвлэрэл",
+            "href": "/collections/im-sorry-flowers"
+          },
+          {
+            "label": "Дэмжлэг",
+            "href": "/collections/sympathy-flowers"
+          }
+        ]
+      },
+      {
+        "label": "Цуглуулга",
+        "href": "/collections/bouquets",
+        "links": [
+          {
+            "label": "Бүх баглаа",
+            "href": "/collections/bouquets"
+          },
+          {
+            "label": "Онцлох цуглуулга",
+            "href": "/collections/signature-collection",
+            "badge": "Шинэ"
+          },
+          {
+            "label": "Зөөлөн өнгө",
+            "href": "/collections/pastel-collection"
+          },
+          {
+            "label": "Сарнайн баглаа",
+            "href": "/collections/rose-bouquets"
+          },
+          {
+            "label": "Цэнхэр ба нил",
+            "href": "/collections/blue-collection"
+          },
+          {
+            "label": "Сагс, хайрцагтай цэцэг",
+            "href": "/collections/flower-baskets"
+          }
+        ]
+      },
+      {
+        "label": "Бэлэг",
+        "href": "/collections/gifts",
+        "links": [
+          {
+            "label": "Бүх бэлэг",
+            "href": "/collections/gifts"
+          },
+          {
+            "label": "Үсэг, тоотой баглаа",
+            "href": "/collections/personalized-bouquets"
+          },
+          {
+            "label": "Баярын чимэглэл",
+            "href": "/collections/seasonal-collection"
+          }
+        ]
+      }
+    ],
+    "promos": [
+      {
+        "href": "/collections/flower-baskets",
+        "image": "navFlowers",
+        "title": "Өнгөөр илэрхийлэх сэтгэл",
+        "description": "Сагс, хайрцагтай цэцгийн сонголтууд"
+      },
+      {
+        "href": "/collections/signature-collection",
+        "image": "navArrangements",
+        "title": "Таны онцгой баглаа",
+        "description": "Nandé-ийн онцлох цуглуулга"
+      }
+    ]
+  },
+  {
+    "label": "Цуглуулга",
+    "href": "/collections/signature-collection",
+    "groups": [
+      {
+        "label": "Онцлох",
+        "href": "/collections/signature-collection",
+        "links": [
+          {
+            "label": "Онцлох баглаанууд",
+            "href": "/collections/signature-collection"
+          },
+          {
+            "label": "Сарнайн сонголт",
+            "href": "/collections/rose-bouquets"
+          },
+          {
+            "label": "Сагс ба хайрцаг",
+            "href": "/collections/flower-baskets"
+          }
+        ]
+      },
+      {
+        "label": "Өнгөөр",
+        "href": "/collections/pastel-collection",
+        "links": [
+          {
+            "label": "Зөөлөн өнгө",
+            "href": "/collections/pastel-collection"
+          },
+          {
+            "label": "Цэнхэр ба нил",
+            "href": "/collections/blue-collection"
+          },
+          {
+            "label": "Хайрын улаан",
+            "href": "/collections/anniversary-flowers"
+          }
+        ]
+      },
+      {
+        "label": "Сонголт",
+        "href": "/collections/all",
+        "links": [
+          {
+            "label": "Бүх бүтээгдэхүүн",
+            "href": "/collections/all"
+          },
+          {
+            "label": "Баярын чимэглэл",
+            "href": "/collections/seasonal-collection"
+          },
+          {
+            "label": "Өдөр тутмын цэцэг",
+            "href": "/collections/weekly-selection"
+          },
+          {
+            "label": "Цэцгийн зөвлөмж",
+            "href": "/blogs/news"
+          }
+        ]
+      }
+    ],
+    "promos": [
+      {
+        "href": "/collections/pastel-collection",
+        "image": "pastelBouquet",
+        "title": "Зөөлөн өнгийн ертөнц",
+        "description": "Пастел туяа, дулаан мэдрэмжтэй баглаанууд"
+      },
+      {
+        "href": "/collections/congratulations-flowers",
+        "image": "navCollection",
+        "title": "Баяр хүргэх мөч",
+        "description": "Шинэ эхлэл, онцгой өдөрт өнгө нэмье"
+      }
+    ]
+  },
+  {
+    "label": "Хурим",
+    "href": "/pages/weddings",
+    "groups": [],
+    "promos": []
+  },
+  {
+    "label": "Арга хэмжээ",
+    "href": "/pages/events-page",
+    "groups": [],
+    "promos": []
+  },
+  {
+    "label": "Шинэ жил",
+    "href": "/collections/seasonal-collection",
+    "groups": [
+      {
+        "label": "Баярын сонголт",
+        "href": "/collections/seasonal-collection",
+        "links": [
+          {
+            "label": "Баярын чимэглэлүүд",
+            "href": "/collections/seasonal-collection"
+          },
+          {
+            "label": "Чимэглэлийн санаа",
+            "href": "/pages/christmas-hotels"
+          }
+        ]
+      }
+    ],
+    "promos": []
+  },
+  {
+    "label": "Тогтмол цэцэг",
+    "href": "/pages/weekly-flowers",
+    "groups": [],
+    "promos": []
+  }
+]

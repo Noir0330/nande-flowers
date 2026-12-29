@@ -1,0 +1,16 @@
+{
+  "language": {
+    "changeLanguage": "切换语言",
+    "label": "选择语言",
+    "short": {
+      "mn": "MN",
+      "en": "EN",
+      "zh": "中"
+    },
+    "names": {
+      "mn": "Монгол",
+      "en": "English",
+      "zh": "中文"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+services:
+  nginx:
+    environment:
+      PRIMARY_DOMAIN: ${PRIMARY_DOMAIN:?Set PRIMARY_DOMAIN}
+      APEX_DOMAIN: ${APEX_DOMAIN:?Set APEX_DOMAIN}
+      NGINX_ENVSUBST_FILTER: "PRIMARY_DOMAIN|APEX_DOMAIN"
+    volumes: !override
+      - ./deploy/nginx/bootstrap.conf.template:/etc/nginx/templates/default.conf.template:ro
+      - certbot-webroot:/var/www/certbot:ro
+  certbot:
+    image: certbot/certbot:latest
+    volumes:
+      - certbot-webroot:/var/www/certbot
+      - letsencrypt:/etc/letsencrypt
+    networks: [private]
+
+volumes:
+  certbot-webroot:
+  letsencrypt:

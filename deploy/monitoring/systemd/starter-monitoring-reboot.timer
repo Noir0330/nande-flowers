@@ -1,0 +1,11 @@
+[Unit]
+Description=Check for required reboot at 04:00 Ulaanbaatar time
+
+[Timer]
+OnCalendar=*-*-* 04:00:00 Asia/Ulaanbaatar
+AccuracySec=1s
+RandomizedDelaySec=0
+Persistent=false
+
+[Install]
+WantedBy=timers.target

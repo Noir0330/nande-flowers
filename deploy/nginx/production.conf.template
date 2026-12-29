@@ -1,0 +1,61 @@
+# Optional, root-managed monitoring vhost. Application releases do not provision accounts.
+include /etc/nginx/monitoring/*.conf;
+
+server {
+    listen 80;
+    server_name ${APEX_DOMAIN} ${PRIMARY_DOMAIN};
+    location /.well-known/acme-challenge/ { root /var/www/certbot; }
+    location / { return 301 https://${PRIMARY_DOMAIN}$request_uri; }
+}
+
+server {
+    listen 443 ssl;
+    server_name ${APEX_DOMAIN};
+    ssl_certificate /etc/nginx/tls/fullchain.pem;
+    ssl_certificate_key /etc/nginx/tls/privkey.pem;
+    return 301 https://${PRIMARY_DOMAIN}$request_uri;
+}
+
+server {
+    listen 443 ssl;
+    server_name ${PRIMARY_DOMAIN};
+    ssl_certificate /etc/nginx/tls/fullchain.pem;
+    ssl_certificate_key /etc/nginx/tls/privkey.pem;
+    ssl_protocols TLSv1.2 TLSv1.3;
+    ssl_session_cache shared:SSL:10m;
+    client_max_body_size 12m;
+    # Containers can get new IPs after backup or reboot; refresh Docker DNS.
+    resolver 127.0.0.11 valid=5s ipv6=off;
+    resolver_timeout 5s;
+    add_header Strict-Transport-Security "max-age=31536000; includeSubDomains" always;
+    add_header X-Content-Type-Options nosniff always;
+    add_header Referrer-Policy strict-origin-when-cross-origin always;
+    add_header X-Frame-Options DENY always;
+
+    location /api/ {
+        set $backend_upstream backend:4100;
+        proxy_pass http://$backend_upstream;
+        proxy_set_header Host $http_host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto https;
+    }
+
+    location /starter/ {
+        # Homepage video uploads support up to 100 MiB in the API contract.
+        client_max_body_size 100m;
+        set $s3_upstream s3:8333;
+        proxy_pass http://$s3_upstream;
+        proxy_set_header Host $http_host;
+        proxy_request_buffering off;
+    }
+
+    location / {
+        set $portal_upstream portal:3000;
+        proxy_pass http://$portal_upstream;
+        proxy_set_header Host $http_host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto https;
+    }
+}

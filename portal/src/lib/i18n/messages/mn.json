@@ -1,0 +1,16 @@
+{
+  "language": {
+    "changeLanguage": "Хэл солих",
+    "label": "Хэл сонгох",
+    "short": {
+      "mn": "MN",
+      "en": "EN",
+      "zh": "中"
+    },
+    "names": {
+      "mn": "Монгол",
+      "en": "English",
+      "zh": "中文"
+    }
+  }
+}

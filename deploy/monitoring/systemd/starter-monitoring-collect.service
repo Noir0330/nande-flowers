@@ -1,0 +1,19 @@
+[Unit]
+Description=Starter health collection and Slack notifications
+After=network-online.target docker.service
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 -B /usr/local/lib/starter-monitoring/collect.py
+UMask=0077
+MemoryMax=192M
+CPUQuota=50%
+TimeoutStartSec=90
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectHome=true
+ProtectSystem=strict
+ReadWritePaths=/var/lib/starter-monitoring /var/lib/starter-monitoring-private /var/lock
+# Root owns the bounded collector; it accesses Docker only through fixed read commands.
+# The dashboard user has no Docker access or notification credentials.

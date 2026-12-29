@@ -1,0 +1,33 @@
+[Unit]
+Description=Starter monitoring dashboard
+After=network.target
+ConditionPathExists=/etc/starter-monitoring/accounts.sqlite3
+
+[Service]
+User=starter-monitoring
+Group=starter-monitoring
+ExecStart=/usr/bin/python3 -B /usr/local/lib/starter-monitoring/server.py
+Restart=on-failure
+RestartSec=5
+RuntimeDirectory=starter-monitoring
+RuntimeDirectoryMode=0755
+# Preserve the directory inode mounted inside Docker nginx across service restarts.
+RuntimeDirectoryPreserve=yes
+UMask=0077
+MemoryMax=160M
+CPUQuota=25%
+TasksMax=32
+LimitNOFILE=256
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ProtectKernelTunables=true
+ProtectKernelModules=true
+ProtectControlGroups=true
+RestrictSUIDSGID=true
+ReadWritePaths=/var/lib/starter-monitoring-auth /run/starter-monitoring
+RestrictAddressFamilies=AF_INET AF_UNIX
+
+[Install]
+WantedBy=multi-user.target

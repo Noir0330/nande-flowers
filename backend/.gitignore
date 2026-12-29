@@ -1,0 +1,16 @@
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+
+# Local secrets must not be committed.
+.env
+.env.*
+!.env.example
+*.pem
+
+.DS_Store
+*-debug.log*
+
+# Prisma-generated client.
+src/generated/

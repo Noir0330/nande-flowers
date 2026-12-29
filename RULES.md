@@ -1,0 +1,13 @@
+# Repository rules
+- Backend business features belong in backend/src/modules/<domain>.
+- Portal feature UI belongs in portal/src/features/<domain>; keep routes thin.
+- Backend owns Zod API schemas in backend/packages/contracts/src. Run backend pnpm gen:contracts after contract changes; never edit the portal generated copy by hand.
+- Portal must not import backend source or backend-only packages.
+- Protect admin endpoints with requirePermission and audit mutations without passwords or tokens.
+- Use the shared Prisma client, register soft-deleted models, and use version-based optimistic locking (HTTP 409) on editable records.
+- Use presigned URLs for uploads; do not make private attachment scopes public.
+- Add integration tests for endpoint behavior and unauthenticated/unauthorized access.
+- Only the admin role is seeded. Future roles use stored permissions; no branch- or job-title-specific access rules are built in.
+- Never edit filled configuration, secrets, certificates or live data. Keep them out of Git.
+- Run typecheck, lint, relevant tests and builds. Infrastructure changes also require Compose rendering and deployment tests.
+- The starter uses its own starter database, isolated starter_test database, storage and Compose namespace. Never connect it to the source project's services or data.

@@ -1,0 +1,27 @@
+services:
+  nginx:
+    environment:
+      PRIMARY_DOMAIN: ${PRIMARY_DOMAIN:?Set PRIMARY_DOMAIN}
+      APEX_DOMAIN: ${APEX_DOMAIN:?Set APEX_DOMAIN}
+      NGINX_ENVSUBST_FILTER: "PRIMARY_DOMAIN|APEX_DOMAIN"
+    ports:
+      - "443:443"
+    volumes: !override
+      - ./deploy/nginx/production.conf.template:/etc/nginx/templates/default.conf.template:ro
+      - certbot-webroot:/var/www/certbot:ro
+      - /etc/starter/tls:/etc/nginx/tls:ro
+      # Empty until monitoring is explicitly installed/published by the operator.
+      - /etc/starter/monitoring/nginx:/etc/nginx/monitoring:ro
+      - /etc/starter/monitoring/letsencrypt:/etc/nginx/monitoring-tls:ro
+      - /run/starter-monitoring:/run/starter-monitoring:ro
+  certbot:
+    image: certbot/certbot:latest
+    profiles: [acme]
+    volumes:
+      - certbot-webroot:/var/www/certbot
+      - letsencrypt:/etc/letsencrypt
+    networks: [private]
+
+volumes:
+  certbot-webroot:
+  letsencrypt:

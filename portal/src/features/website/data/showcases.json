@@ -1,0 +1,605 @@
+[
+  {
+    "slug": "weddings",
+    "hero": {
+      "id": "shopify-section-template--31224626315647__slideshow_fQzHLW",
+      "size": "sm",
+      "asset": {
+        "src": "/website/images/51875762245-61dcce5fbd-k_6Xx1-b9504bf1d5.jpg",
+        "width": 1920,
+        "height": 1280,
+        "srcSet": "/website/images/51875762245-61dcce5fbd-k_6Xx1-ce930ad28e.jpg 800w, /website/images/51875762245-61dcce5fbd-k_6Xx1-d0385f8e14.webp 1800w, /website/images/51875762245-61dcce5fbd-k_6Xx1-b9504bf1d5.jpg 1920w"
+      },
+      "alt": "Хуримын цэцгэн чимэглэл",
+      "gradient": "none",
+      "position": "center center"
+    },
+    "introId": "shopify-section-template--31224626315647__intro",
+    "introContainer": "container container--sm",
+    "scheme": "scheme-2",
+    "contactHref": "/pages/contact-us?type=weddings",
+    "galleryLayout": "mosaic",
+    "galleries": [
+      {
+        "id": "shopify-section-template--31224626315647__gallery_1",
+        "title": "Зөөлөн өнгийн хуримын санаа",
+        "credit": "",
+        "images": [
+          {
+            "asset": {
+              "src": "/website/images/showcase-b5afcac03531a6.avif",
+              "width": 1920,
+              "height": 1280,
+              "srcSet": "/website/images/showcase-ffc1a98f796392.jpg 600w, /website/images/showcase-892ef9ae19d609.jpg 1000w, /website/images/showcase-b5afcac03531a6.avif 1600w"
+            },
+            "alt": "Хуримын цэцгэн чимэглэл — 1.1",
+            "columnSpan": 8,
+            "rowSpan": 1
+          },
+          {
+            "asset": {
+              "src": "/website/images/showcase-400d3795ea21cd.jpg",
+              "width": 1281,
+              "height": 1920,
+              "srcSet": "/website/images/showcase-348a0a48f138c0.jpg 600w, /website/images/showcase-7a58a585c7f4e7.avif 1000w, /website/images/showcase-400d3795ea21cd.jpg 1281w"
+            },
+            "alt": "Хуримын цэцгэн чимэглэл — 1.2",
+            "columnSpan": 4,
+            "rowSpan": 1
+          },
+          {
+            "asset": {
+              "src": "/website/images/showcase-861503bb9ddde0.jpg",
+              "width": 1280,
+              "height": 1920,
+              "srcSet": "/website/images/showcase-ca0351b18b944c.jpg 600w, /website/images/showcase-e420548bd727d9.avif 1000w, /website/images/showcase-861503bb9ddde0.jpg 1280w"
+            },
+            "alt": "Хуримын цэцгэн чимэглэл — 1.3",
+            "columnSpan": 4,
+            "rowSpan": 1
+          },
+          {
+            "asset": {
+              "src": "/website/images/showcase-e3e663666fa3da.avif",
+              "width": 1920,
+              "height": 1463,
+              "srcSet": "/website/images/showcase-9157f8350ea7e7.jpg 600w, /website/images/showcase-2e107febd009af.jpg 1000w, /website/images/showcase-e3e663666fa3da.avif 1600w"
+            },
+            "alt": "Хуримын цэцгэн чимэглэл — 1.4",
+            "columnSpan": 8,
+            "rowSpan": 1
+          }
+        ],
+        "bordered": true
+      },
+      {
+        "id": "shopify-section-template--31224626315647__gallery_2",
+        "title": "Ягаан туяатай романтик баглаанууд",
+        "credit": "",
+        "images": [
+          {
+            "asset": {
+              "src": "/website/images/showcase-3e4adb6ff19782.jpg",
+              "width": 1909,
+              "height": 1276,
+              "srcSet": "/website/images/showcase-b3fc8f2fabd2ba.jpg 600w, /website/images/showcase-1bcb5991137631.jpg 1000w, /website/images/showcase-3e4adb6ff19782.jpg 1600w"
+            },
+            "alt": "Хуримын цэцгэн чимэглэл — 2.1",
+            "columnSpan": 8,
+            "rowSpan": 1
+          },
+          {
+            "asset": {
+              "src": "/website/images/showcase-cc77122a1b8ec5.jpg",
+              "width": 897,
+              "height": 1340,
+              "srcSet": "/website/images/showcase-e26670e2564c37.jpg 600w, /website/images/showcase-cc77122a1b8ec5.jpg 897w"
+            },
+            "alt": "Хуримын цэцгэн чимэглэл — 2.2",
+            "columnSpan": 4,
+            "rowSpan": 1
+          },
+          {
+            "asset": {
+              "src": "/website/images/showcase-33631a3d3a1ce0.jpg",
+              "width": 1920,
+              "height": 1280,
+              "srcSet": "/website/images/showcase-1ebd849f9d3487.jpg 600w, /website/images/showcase-9e749278c09621.jpg 1000w, /website/images/showcase-33631a3d3a1ce0.jpg 1600w"
+            },
+            "alt": "Хуримын цэцгэн чимэглэл — 2.3",
+            "columnSpan": 4,
+            "rowSpan": 1
+          },
+          {
+            "asset": {
+              "src": "/website/images/showcase-6b73a0073388a4.jpg",
+              "width": 914,
+              "height": 1365,
+              "srcSet": "/website/images/showcase-3a4b4fb09c77b9.jpg 600w, /website/images/showcase-6b73a0073388a4.jpg 914w"
+            },
+            "alt": "Хуримын цэцгэн чимэглэл — 2.4",
+            "columnSpan": 8,
+            "rowSpan": 1
+          }
+        ],
+        "bordered": true
+      },
+      {
+        "id": "shopify-section-template--31224626315647__gallery_3",
+        "title": "Тод өнгөөр онцгойрох мөч",
+        "credit": "",
+        "images": [
+          {
+            "asset": {
+              "src": "/website/images/showcase-900e8d30a8adfb.jpg",
+              "width": 1920,
+              "height": 1280,
+              "srcSet": "/website/images/showcase-4cc3b643864bd6.jpg 600w, /website/images/showcase-f26d57d97a1e6e.jpg 1000w, /website/images/showcase-900e8d30a8adfb.jpg 1600w"
+            },
+            "alt": "Хуримын цэцгэн чимэглэл — 3.1",
+            "columnSpan": 8,
+            "rowSpan": 1
+          },
+          {
+            "asset": {
+              "src": "/website/images/showcase-45a982a6bd2361.jpg",
+              "width": 1280,
+              "height": 1920,
+              "srcSet": "/website/images/showcase-7a97805e20c47e.jpg 600w, /website/images/showcase-cdf83024368180.jpg 1000w, /website/images/showcase-45a982a6bd2361.jpg 1280w"
+            },
+            "alt": "Хуримын цэцгэн чимэглэл — 3.2",
+            "columnSpan": 4,
+            "rowSpan": 1
+          },
+          {
+            "asset": {
+              "src": "/website/images/showcase-29c7f2793c989b.jpg",
+              "width": 1920,
+              "height": 1280,
+              "srcSet": "/website/images/showcase-36ccb24a375577.jpg 600w, /website/images/showcase-5d719a48da8570.jpg 1000w, /website/images/showcase-29c7f2793c989b.jpg 1600w"
+            },
+            "alt": "Хуримын цэцгэн чимэглэл — 3.3",
+            "columnSpan": 4,
+            "rowSpan": 1
+          },
+          {
+            "asset": {
+              "src": "/website/images/showcase-9a30f2c0ee7713.jpg",
+              "width": 1280,
+              "height": 1920,
+              "srcSet": "/website/images/showcase-a7bc2b76a4dd30.jpg 600w, /website/images/showcase-57340c9a197587.jpg 1000w, /website/images/showcase-9a30f2c0ee7713.jpg 1280w"
+            },
+            "alt": "Хуримын цэцгэн чимэглэл — 3.4",
+            "columnSpan": 8,
+            "rowSpan": 1
+          }
+        ],
+        "bordered": true
+      },
+      {
+        "id": "shopify-section-template--31224626315647__gallery_4",
+        "title": "Цагаан ба ногоон өнгийн хослол",
+        "credit": "",
+        "images": [
+          {
+            "asset": {
+              "src": "/website/images/showcase-ace998fb1df1c1.jpg",
+              "width": 1920,
+              "height": 1280,
+              "srcSet": "/website/images/colleenandsimon-274_EZiE-8ad365d5c4.jpg 600w, /website/images/colleenandsimon-274_EZiE-f84d6d2314.webp 1000w, /website/images/showcase-ace998fb1df1c1.jpg 1600w"
+            },
+            "alt": "Хуримын цэцгэн чимэглэл — 4.1",
+            "columnSpan": 8,
+            "rowSpan": 1
+          },
+          {
+            "asset": {
+              "src": "/website/images/showcase-1ce71aac38f067.jpg",
+              "width": 1286,
+              "height": 1920,
+              "srcSet": "/website/images/showcase-94fb7811920ff6.jpg 600w, /website/images/showcase-4098c825d738bd.jpg 1000w, /website/images/showcase-1ce71aac38f067.jpg 1286w"
+            },
+            "alt": "Хуримын цэцгэн чимэглэл — 4.2",
+            "columnSpan": 4,
+            "rowSpan": 1
+          },
+          {
+            "asset": {
+              "src": "/website/images/showcase-6fb93bffbecdb5.jpg",
+              "width": 1920,
+              "height": 1280,
+              "srcSet": "/website/images/showcase-bdbea13cd75dd1.jpg 600w, /website/images/showcase-e7b9e951aa3cf0.jpg 1000w, /website/images/showcase-6fb93bffbecdb5.jpg 1600w"
+            },
+            "alt": "Хуримын цэцгэн чимэглэл — 4.3",
+            "columnSpan": 4,
+            "rowSpan": 1
+          },
+          {
+            "asset": {
+              "src": "/website/images/showcase-eca916e0e0cab5.jpg",
+              "width": 1285,
+              "height": 1920,
+              "srcSet": "/website/images/showcase-bf95f7ee5893d5.jpg 600w, /website/images/showcase-83bf5b4f96ccbf.jpg 1000w, /website/images/showcase-eca916e0e0cab5.jpg 1285w"
+            },
+            "alt": "Хуримын цэцгэн чимэглэл — 4.4",
+            "columnSpan": 8,
+            "rowSpan": 1
+          }
+        ],
+        "bordered": true
+      }
+    ]
+  },
+  {
+    "slug": "events-page",
+    "hero": {
+      "id": "shopify-section-template--31224625987967__slideshow_Hxt9XV",
+      "size": "xs",
+      "asset": {
+        "src": "/website/images/showcase-47c82f66f5ac4f.jpg",
+        "width": 1920,
+        "height": 1280,
+        "srcSet": "/website/images/catalog-0d5f2e17db3076.jpg 800w, /website/images/showcase-f7a4d59471c89b.avif 1800w, /website/images/showcase-47c82f66f5ac4f.jpg 1920w"
+      },
+      "alt": "Арга хэмжээний цэцгэн чимэглэл",
+      "gradient": "none",
+      "position": "center center"
+    },
+    "introId": "shopify-section-template--31224625987967__intro",
+    "introContainer": "container container--large",
+    "scheme": "scheme-1",
+    "contactHref": "/pages/contact-us?type=events",
+    "galleryLayout": "columns",
+    "galleries": [
+      {
+        "id": "shopify-section-template--31224625987967__gallery_1",
+        "title": "",
+        "credit": "",
+        "images": [
+          {
+            "asset": {
+              "src": "/website/images/showcase-a0cf6bc38296f9.jpg",
+              "width": 1920,
+              "height": 1280,
+              "srcSet": "/website/images/showcase-f3e308efcba134.jpg 600w, /website/images/showcase-98bc4ff622e7f8.jpg 1000w, /website/images/showcase-a0cf6bc38296f9.jpg 1600w"
+            },
+            "alt": "Арга хэмжээний цэцгэн чимэглэл — 1.1",
+            "columnSpan": 3,
+            "rowSpan": 2
+          },
+          {
+            "asset": {
+              "src": "/website/images/showcase-c94b1cc2735fbd.jpg",
+              "width": 1280,
+              "height": 1920,
+              "srcSet": "/website/images/showcase-f3fb4fd93123ae.jpg 600w, /website/images/showcase-5798f57c12c670.jpg 1000w, /website/images/showcase-c94b1cc2735fbd.jpg 1280w"
+            },
+            "alt": "Арга хэмжээний цэцгэн чимэглэл — 1.2",
+            "columnSpan": 3,
+            "rowSpan": 2
+          },
+          {
+            "asset": {
+              "src": "/website/images/showcase-e83d1f407eaa6e.jpg",
+              "width": 1920,
+              "height": 1280,
+              "srcSet": "/website/images/showcase-495d1fd755f984.jpg 600w, /website/images/showcase-aba9ef5c93fcb2.jpg 1000w, /website/images/showcase-e83d1f407eaa6e.jpg 1600w"
+            },
+            "alt": "Арга хэмжээний цэцгэн чимэглэл — 1.3",
+            "columnSpan": 3,
+            "rowSpan": 2
+          },
+          {
+            "asset": {
+              "src": "/website/images/showcase-5d60363d2a6f78.jpg",
+              "width": 1280,
+              "height": 1920,
+              "srcSet": "/website/images/showcase-06b2cee05f6201.jpg 600w, /website/images/showcase-2dc5bb7a3baf2f.jpg 1000w, /website/images/showcase-5d60363d2a6f78.jpg 1280w"
+            },
+            "alt": "Арга хэмжээний цэцгэн чимэглэл — 1.4",
+            "columnSpan": 3,
+            "rowSpan": 2
+          },
+          {
+            "asset": {
+              "src": "/website/images/showcase-14683ef6d3542c.jpg",
+              "width": 1920,
+              "height": 1280,
+              "srcSet": "/website/images/showcase-4672e18123c8d3.jpg 600w, /website/images/showcase-4e527cd374afe9.jpg 1000w, /website/images/showcase-14683ef6d3542c.jpg 1600w"
+            },
+            "alt": "Арга хэмжээний цэцгэн чимэглэл — 1.5",
+            "columnSpan": 3,
+            "rowSpan": 2
+          },
+          {
+            "asset": {
+              "src": "/website/images/showcase-1d1a77fbbe087e.jpg",
+              "width": 1286,
+              "height": 1920,
+              "srcSet": "/website/images/showcase-a52e7bb87646a6.jpg 600w, /website/images/showcase-281e8a3f472e01.jpg 1000w, /website/images/showcase-1d1a77fbbe087e.jpg 1286w"
+            },
+            "alt": "Арга хэмжээний цэцгэн чимэглэл — 1.6",
+            "columnSpan": 3,
+            "rowSpan": 2
+          },
+          {
+            "asset": {
+              "src": "/website/images/showcase-12690169d4d59a.jpg",
+              "width": 1780,
+              "height": 1187,
+              "srcSet": "/website/images/showcase-99557583fd9a2c.jpg 600w, /website/images/showcase-5d2ce294087350.jpg 1000w, /website/images/showcase-12690169d4d59a.jpg 1600w"
+            },
+            "alt": "Арга хэмжээний цэцгэн чимэглэл — 1.7",
+            "columnSpan": 3,
+            "rowSpan": 2
+          },
+          {
+            "asset": {
+              "src": "/website/images/showcase-e919cb670f3acc.jpg",
+              "width": 1271,
+              "height": 1898,
+              "srcSet": "/website/images/showcase-e597f41f2e03fd.jpg 600w, /website/images/showcase-85ea9cf29618c8.jpg 1000w, /website/images/showcase-e919cb670f3acc.jpg 1271w"
+            },
+            "alt": "Арга хэмжээний цэцгэн чимэглэл — 1.8",
+            "columnSpan": 3,
+            "rowSpan": 2
+          }
+        ],
+        "bordered": true
+      },
+      {
+        "id": "shopify-section-template--31224625987967__gallery_2",
+        "title": "",
+        "credit": "",
+        "images": [
+          {
+            "asset": {
+              "src": "/website/images/showcase-d2b4e0446b55e1.jpg",
+              "width": 1920,
+              "height": 1280,
+              "srcSet": "/website/images/showcase-03579898251e37.jpg 600w, /website/images/showcase-227da100fa880b.jpg 1000w, /website/images/showcase-d2b4e0446b55e1.jpg 1600w"
+            },
+            "alt": "Арга хэмжээний цэцгэн чимэглэл — 2.1",
+            "columnSpan": 3,
+            "rowSpan": 2
+          },
+          {
+            "asset": {
+              "src": "/website/images/showcase-bebc8ff95b33a0.jpg",
+              "width": 1285,
+              "height": 1920,
+              "srcSet": "/website/images/showcase-acb87790b2af9d.jpg 600w, /website/images/showcase-b8b2f6cf1f6e08.jpg 1000w, /website/images/showcase-bebc8ff95b33a0.jpg 1285w"
+            },
+            "alt": "Арга хэмжээний цэцгэн чимэглэл — 2.2",
+            "columnSpan": 3,
+            "rowSpan": 2
+          },
+          {
+            "asset": {
+              "src": "/website/images/showcase-8faacbb4422b65.jpg",
+              "width": 1796,
+              "height": 1197,
+              "srcSet": "/website/images/showcase-60d046666f7dca.jpg 600w, /website/images/showcase-24512dd1d1c493.jpg 1000w, /website/images/showcase-8faacbb4422b65.jpg 1600w"
+            },
+            "alt": "Арга хэмжээний цэцгэн чимэглэл — 2.3",
+            "columnSpan": 3,
+            "rowSpan": 2
+          },
+          {
+            "asset": {
+              "src": "/website/images/showcase-c78090a0dc706c.jpg",
+              "width": 1285,
+              "height": 1920,
+              "srcSet": "/website/images/showcase-57699d8c0d7595.jpg 600w, /website/images/showcase-7c751f19de4cdc.jpg 1000w, /website/images/showcase-c78090a0dc706c.jpg 1285w"
+            },
+            "alt": "Арга хэмжээний цэцгэн чимэглэл — 2.4",
+            "columnSpan": 3,
+            "rowSpan": 2
+          },
+          {
+            "asset": {
+              "src": "/website/images/showcase-15d4288224426c.jpg",
+              "width": 1920,
+              "height": 1280,
+              "srcSet": "/website/images/showcase-986abb3f1b68e3.jpg 600w, /website/images/showcase-14f8562bbe4913.jpg 1000w, /website/images/showcase-15d4288224426c.jpg 1600w"
+            },
+            "alt": "Арга хэмжээний цэцгэн чимэглэл — 2.5",
+            "columnSpan": 3,
+            "rowSpan": 2
+          },
+          {
+            "asset": {
+              "src": "/website/images/showcase-d6052ef5bcead1.jpg",
+              "width": 1281,
+              "height": 1920,
+              "srcSet": "/website/images/showcase-0531e9f6b82a51.jpg 600w, /website/images/showcase-ec3f4e6f6fbfa3.jpg 1000w, /website/images/showcase-d6052ef5bcead1.jpg 1281w"
+            },
+            "alt": "Арга хэмжээний цэцгэн чимэглэл — 2.6",
+            "columnSpan": 3,
+            "rowSpan": 2
+          },
+          {
+            "asset": {
+              "src": "/website/images/showcase-bf15a0b18df627.jpg",
+              "width": 1920,
+              "height": 1280,
+              "srcSet": "/website/images/showcase-b6a0167da66035.jpg 600w, /website/images/showcase-6c574f8a09c714.jpg 1000w, /website/images/showcase-bf15a0b18df627.jpg 1600w"
+            },
+            "alt": "Арга хэмжээний цэцгэн чимэглэл — 2.7",
+            "columnSpan": 3,
+            "rowSpan": 2
+          },
+          {
+            "asset": {
+              "src": "/website/images/showcase-42b5eb1244f05f.jpg",
+              "width": 1281,
+              "height": 1920,
+              "srcSet": "/website/images/showcase-8af099cf5197dc.jpg 600w, /website/images/showcase-a195b5460381be.jpg 1000w, /website/images/showcase-42b5eb1244f05f.jpg 1281w"
+            },
+            "alt": "Арга хэмжээний цэцгэн чимэглэл — 2.8",
+            "columnSpan": 3,
+            "rowSpan": 2
+          }
+        ],
+        "bordered": true
+      }
+    ]
+  },
+  {
+    "slug": "weekly-flowers",
+    "hero": {
+      "id": "shopify-section-template--31224626348415__slideshow_JNegnV",
+      "size": "sm",
+      "asset": {
+        "src": "/website/images/showcase-df1e18eb47e458.jpg",
+        "width": 3840,
+        "height": 2560,
+        "srcSet": "/website/images/catalog-aae4e7d056ff4a.jpg 800w, /website/images/showcase-9f9a552fa46521.jpg 1800w, /website/images/showcase-df1e18eb47e458.jpg 2400w"
+      },
+      "alt": "Тогтмол цэцгийн чимэглэл",
+      "gradient": "linear-gradient(180deg, rgba(54,54,54,.2), rgba(4,4,4,.06) 100%)",
+      "position": "center center"
+    },
+    "introId": "shopify-section-template--31224626348415__intro",
+    "introContainer": "container container--lg",
+    "scheme": "scheme-2",
+    "contactHref": "/pages/contact-us?type=weekly-flowers",
+    "galleryLayout": "mosaic",
+    "galleries": [
+      {
+        "id": "shopify-section-template--31224626348415__media_grid_3UFNix",
+        "title": "",
+        "credit": "",
+        "images": [
+          {
+            "asset": {
+              "src": "/website/images/showcase-e8849541c04951.avif",
+              "width": 3840,
+              "height": 2560,
+              "srcSet": "/website/images/showcase-415710d611bb9c.jpg 600w, /website/images/showcase-356fd491af1254.jpg 1000w, /website/images/showcase-e8849541c04951.avif 1600w"
+            },
+            "alt": "Тогтмол цэцгийн чимэглэл — 1.1",
+            "columnSpan": 8,
+            "rowSpan": 1
+          },
+          {
+            "asset": {
+              "src": "/website/images/showcase-c5f845fbdcdaee.jpg",
+              "width": 3150,
+              "height": 3938,
+              "srcSet": "/website/images/showcase-ce862793bf3e5b.jpg 600w, /website/images/showcase-8dc979b56c981e.avif 1000w, /website/images/showcase-c5f845fbdcdaee.jpg 1600w"
+            },
+            "alt": "Тогтмол цэцгийн чимэглэл — 1.2",
+            "columnSpan": 4,
+            "rowSpan": 1
+          },
+          {
+            "asset": {
+              "src": "/website/images/showcase-e4281bc86cfa80.jpg",
+              "width": 2784,
+              "height": 1856,
+              "srcSet": "/website/images/showcase-944d8a73a0416a.jpg 600w, /website/images/showcase-2f0ea9cdb72cbf.avif 1000w, /website/images/showcase-e4281bc86cfa80.jpg 1600w"
+            },
+            "alt": "Тогтмол цэцгийн чимэглэл — 1.3",
+            "columnSpan": 4,
+            "rowSpan": 1
+          },
+          {
+            "asset": {
+              "src": "/website/images/showcase-6e62d3d655e6bd.avif",
+              "width": 3840,
+              "height": 2432,
+              "srcSet": "/website/images/showcase-9f12805d66805a.jpg 600w, /website/images/showcase-78bc68c8524797.jpg 1000w, /website/images/showcase-6e62d3d655e6bd.avif 1600w"
+            },
+            "alt": "Тогтмол цэцгийн чимэглэл — 1.4",
+            "columnSpan": 8,
+            "rowSpan": 1
+          }
+        ],
+        "bordered": false
+      },
+      {
+        "id": "shopify-section-template--31224626348415__gallery_2",
+        "title": "",
+        "credit": "",
+        "images": [
+          {
+            "asset": {
+              "src": "/website/images/showcase-ffee4f0e2da124.jpg",
+              "width": 1909,
+              "height": 1290,
+              "srcSet": "/website/images/showcase-067c2e555eaecf.jpg 600w, /website/images/showcase-f3c80179cba90c.jpg 1000w, /website/images/showcase-ffee4f0e2da124.jpg 1600w"
+            },
+            "alt": "Тогтмол цэцгийн чимэглэл — 2.1",
+            "columnSpan": 8,
+            "rowSpan": 1
+          },
+          {
+            "asset": {
+              "src": "/website/images/showcase-b245c2e0877ca9.jpg",
+              "width": 2560,
+              "height": 3301,
+              "srcSet": "/website/images/showcase-9841765f713dae.jpg 600w, /website/images/showcase-560d395ceccc68.jpg 1000w, /website/images/showcase-b245c2e0877ca9.jpg 1600w"
+            },
+            "alt": "Тогтмол цэцгийн чимэглэл — 2.2",
+            "columnSpan": 4,
+            "rowSpan": 1
+          },
+          {
+            "asset": {
+              "src": "/website/images/showcase-898c27275421b5.jpg",
+              "width": 3261,
+              "height": 2174,
+              "srcSet": "/website/images/showcase-5a75ac9510e2b4.jpg 600w, /website/images/showcase-ba3126ed9dd199.jpg 1000w, /website/images/showcase-898c27275421b5.jpg 1600w"
+            },
+            "alt": "Тогтмол цэцгийн чимэглэл — 2.3",
+            "columnSpan": 4,
+            "rowSpan": 1
+          },
+          {
+            "asset": {
+              "src": "/website/images/showcase-6ebc6a0f0342df.jpg",
+              "width": 3737,
+              "height": 2497,
+              "srcSet": "/website/images/showcase-c0508d30492846.jpg 600w, /website/images/showcase-31903d4255c6de.jpg 1000w, /website/images/showcase-6ebc6a0f0342df.jpg 1600w"
+            },
+            "alt": "Тогтмол цэцгийн чимэглэл — 2.4",
+            "columnSpan": 8,
+            "rowSpan": 1
+          }
+        ],
+        "bordered": false
+      },
+      {
+        "id": "shopify-section-template--31224626348415__media_grid_hKjwwp",
+        "title": "",
+        "credit": "",
+        "images": [
+          {
+            "asset": {
+              "src": "/website/images/showcase-458e5fe13f58a5.jpg",
+              "width": 3840,
+              "height": 2314,
+              "srcSet": "/website/images/showcase-0501ee683da8da.jpg 600w, /website/images/showcase-12a7177b3a38a8.jpg 1000w, /website/images/showcase-458e5fe13f58a5.jpg 1600w"
+            },
+            "alt": "Тогтмол цэцгийн чимэглэл — 3.1",
+            "columnSpan": 8,
+            "rowSpan": 1
+          },
+          {
+            "asset": {
+              "src": "/website/images/showcase-a13975e20344d1.jpg",
+              "width": 3288,
+              "height": 2561,
+              "srcSet": "/website/images/showcase-9db4144660703d.jpg 600w, /website/images/showcase-335f7d1d9a4651.jpg 1000w, /website/images/showcase-a13975e20344d1.jpg 1600w"
+            },
+            "alt": "Тогтмол цэцгийн чимэглэл — 3.2",
+            "columnSpan": 4,
+            "rowSpan": 1
+          }
+        ],
+        "bordered": false
+      }
+    ]
+  }
+]

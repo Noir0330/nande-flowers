@@ -1,0 +1,74 @@
+{
+  "logo": {
+    "src": "/website/images/nande-logo.png",
+    "width": 2146,
+    "height": 732,
+    "srcSet": ""
+  },
+  "heroFlowers": {
+    "src": "/website/images/51875762245-61dcce5fbd-k_6Xx1-b9504bf1d5.jpg",
+    "width": 1920,
+    "height": 1280,
+    "srcSet": "/website/images/51875762245-61dcce5fbd-k_6Xx1-ce930ad28e.jpg 800w, /website/images/51875762245-61dcce5fbd-k_6Xx1-d0385f8e14.webp 1800w"
+  },
+  "heroCollection": {
+    "src": "/website/images/mcqueensflowerslapada00_SFjn-a67057fddd.jpg",
+    "width": 1920,
+    "height": 1920,
+    "srcSet": "/website/images/mcqueensflowerslapada00_SFjn-303b257200.jpg 800w, /website/images/mcqueensflowerslapada00_SFjn-a8b3f7d15e.webp 1800w"
+  },
+  "heroEvents": {
+    "src": "/website/images/EVENTS-MCQUEENS-22cb6a52a9.webp",
+    "width": 2400,
+    "height": 1500,
+    "srcSet": "/website/images/EVENTS-MCQUEENS-fc37477eaa.jpeg 800w, /website/images/EVENTS-MCQUEENS-1f82ba2306.jpeg 1800w"
+  },
+  "pastelBouquet": {
+    "src": "/website/images/client/client-4d955698647a4b.jpg",
+    "width": 1080,
+    "height": 1440,
+    "srcSet": ""
+  },
+  "flowers": {
+    "src": "/website/images/client/client-ff1bfcf64dc1d6.jpg",
+    "width": 1080,
+    "height": 1440,
+    "srcSet": ""
+  },
+  "flowerBasket": {
+    "src": "/website/images/client/client-a5fab0ecdf5f7f.jpg",
+    "width": 1440,
+    "height": 1440,
+    "srcSet": ""
+  },
+  "featureBasket": {
+    "src": "/website/images/client/client-475b1f68ed4d9c.jpg",
+    "width": 1080,
+    "height": 1393,
+    "srcSet": ""
+  },
+  "navFlowers": {
+    "src": "/website/images/client/client-a5fab0ecdf5f7f.jpg",
+    "width": 1440,
+    "height": 1440,
+    "srcSet": ""
+  },
+  "navCollection": {
+    "src": "/website/images/client/client-59620f664f458c.jpg",
+    "width": 1200,
+    "height": 1600,
+    "srcSet": ""
+  },
+  "logoWhite": {
+    "src": "/website/images/nande-logo.png",
+    "width": 2146,
+    "height": 732,
+    "srcSet": ""
+  },
+  "navArrangements": {
+    "src": "/website/images/client/client-cc093a61161128.jpg",
+    "width": 959,
+    "height": 1167,
+    "srcSet": ""
+  }
+}

@@ -1,0 +1,10 @@
+import { Router } from "express";
+import { authRouter } from "@/modules/auth/auth.routes";
+import { filesRouter } from "@/modules/files/files.routes";
+import { usersRouter } from "@/modules/users/users.routes";
+import { healthRouter } from "./health.routes";
+export const routes: Router = Router();
+routes.use("/health", healthRouter);
+routes.use("/auth", authRouter);
+routes.use("/users", usersRouter);
+routes.use("/files", filesRouter);

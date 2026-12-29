@@ -1,0 +1,717 @@
+{
+  "sourceFolder": "Downloads/web zurag",
+  "currency": "MNT",
+  "priceUnit": "whole tugrik",
+  "pricingStatus": "Draft names, descriptions and prices created for the static client catalog; confirm with the client before publication.",
+  "images": [
+    {
+      "index": 1,
+      "source": "viber_image_2026-12-28_12-02-06-310.jpg",
+      "src": "/website/images/client/client-f95821495e2dc2.jpg",
+      "duplicates": [],
+      "width": 1200,
+      "height": 1601
+    },
+    {
+      "index": 2,
+      "source": "viber_image_2026-12-28_12-02-06-327.jpg",
+      "src": "/website/images/client/client-e8490161a41ea8.jpg",
+      "duplicates": [],
+      "width": 1024,
+      "height": 1366
+    },
+    {
+      "index": 3,
+      "source": "viber_image_2026-12-28_12-02-06-362.jpg",
+      "src": "/website/images/client/client-3689474365ca5b.jpg",
+      "duplicates": [],
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "index": 4,
+      "source": "viber_image_2026-12-28_12-02-06-378.jpg",
+      "src": "/website/images/client/client-860a53de08cf70.jpg",
+      "duplicates": [],
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "index": 5,
+      "source": "viber_image_2026-12-28_12-02-06-825.jpg",
+      "src": "/website/images/client/client-73de3f9a5772e2.jpg",
+      "duplicates": [],
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "index": 6,
+      "source": "viber_image_2026-12-28_12-02-06-857.jpg",
+      "src": "/website/images/client/client-47b5149de7f671.jpg",
+      "duplicates": [],
+      "width": 1024,
+      "height": 1365
+    },
+    {
+      "index": 7,
+      "source": "viber_image_2026-12-28_12-02-06-882.jpg",
+      "src": "/website/images/client/client-5ff7ee10e87f8b.jpg",
+      "duplicates": [],
+      "width": 720,
+      "height": 960
+    },
+    {
+      "index": 8,
+      "source": "viber_image_2026-12-28_12-08-01-955.jpg",
+      "src": "/website/images/client/client-408b4d9cae9583.jpg",
+      "duplicates": [],
+      "width": 1104,
+      "height": 1456
+    },
+    {
+      "index": 9,
+      "source": "viber_image_2026-12-28_12-10-45-201.jpg",
+      "src": "/website/images/client/client-d3305325d0da02.jpg",
+      "duplicates": [],
+      "width": 1080,
+      "height": 1440
+    },
+    {
+      "index": 10,
+      "source": "viber_image_2026-12-28_12-10-45-237.jpg",
+      "src": "/website/images/client/client-8ce3d3a5f5f289.jpg",
+      "duplicates": [],
+      "width": 1080,
+      "height": 1448
+    },
+    {
+      "index": 11,
+      "source": "viber_image_2026-12-28_12-10-45-271.jpg",
+      "src": "/website/images/client/client-78f71a5cb241c2.jpg",
+      "duplicates": [],
+      "width": 1080,
+      "height": 1291
+    },
+    {
+      "index": 12,
+      "source": "viber_image_2026-12-28_12-10-45-311.jpg",
+      "src": "/website/images/client/client-eb7094f91807a5.jpg",
+      "duplicates": [],
+      "width": 900,
+      "height": 1600
+    },
+    {
+      "index": 13,
+      "source": "viber_image_2026-12-28_12-10-45-349.jpg",
+      "src": "/website/images/client/client-f82fa03a4ce6af.jpg",
+      "duplicates": [],
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "index": 14,
+      "source": "viber_image_2026-12-28_12-10-45-386.jpg",
+      "src": "/website/images/client/client-a19eac5cf07fad.jpg",
+      "duplicates": [],
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "index": 15,
+      "source": "viber_image_2026-12-28_12-10-45-424.jpg",
+      "src": "/website/images/client/client-08b1eb55db1b64.jpg",
+      "duplicates": [],
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "index": 16,
+      "source": "viber_image_2026-12-28_12-10-45-908.jpg",
+      "src": "/website/images/client/client-63adf8a5416ae4.jpg",
+      "duplicates": [],
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "index": 17,
+      "source": "viber_image_2026-12-28_12-10-45-981.jpg",
+      "src": "/website/images/client/client-76aea85aca4850.jpg",
+      "duplicates": [],
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "index": 18,
+      "source": "viber_image_2026-12-28_12-10-46-027.jpg",
+      "src": "/website/images/client/client-3fbc3307289207.jpg",
+      "duplicates": [],
+      "width": 1080,
+      "height": 1440
+    },
+    {
+      "index": 19,
+      "source": "viber_image_2026-12-28_12-10-46-069.jpg",
+      "src": "/website/images/client/client-768877d895437e.jpg",
+      "duplicates": [],
+      "width": 1080,
+      "height": 1440
+    },
+    {
+      "index": 20,
+      "source": "viber_image_2026-12-28_12-10-46-106.jpg",
+      "src": "/website/images/client/client-7fd6c51cb59b4f.jpg",
+      "duplicates": [],
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "index": 21,
+      "source": "viber_image_2026-12-28_12-10-46-139.jpg",
+      "src": "/website/images/client/client-4e0f06d8200dd4.jpg",
+      "duplicates": [],
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "index": 22,
+      "source": "viber_image_2026-12-28_12-12-26-396.jpg",
+      "src": "/website/images/client/client-59620f664f458c.jpg",
+      "duplicates": ["viber_image_2026-12-28_12-14-03-701.jpg"],
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "index": 23,
+      "source": "viber_image_2026-12-28_12-12-26-512.jpg",
+      "src": "/website/images/client/client-e6389996b77d58.jpg",
+      "duplicates": [],
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "index": 24,
+      "source": "viber_image_2026-12-28_12-12-26-557.jpg",
+      "src": "/website/images/client/client-f427b48275e1cb.jpg",
+      "duplicates": [],
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "index": 25,
+      "source": "viber_image_2026-12-28_12-12-26-597.jpg",
+      "src": "/website/images/client/client-38a42b7fb6fef0.jpg",
+      "duplicates": [],
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "index": 26,
+      "source": "viber_image_2026-12-28_12-12-26-635.jpg",
+      "src": "/website/images/client/client-c1cf011ac86b42.jpg",
+      "duplicates": [],
+      "width": 1600,
+      "height": 1200
+    },
+    {
+      "index": 27,
+      "source": "viber_image_2026-12-28_12-12-26-668.jpg",
+      "src": "/website/images/client/client-165cac1aef88d9.jpg",
+      "duplicates": [],
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "index": 28,
+      "source": "viber_image_2026-12-28_12-12-26-702.jpg",
+      "src": "/website/images/client/client-19c7e3abb784c9.jpg",
+      "duplicates": [],
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "index": 29,
+      "source": "viber_image_2026-12-28_12-12-26-734.jpg",
+      "src": "/website/images/client/client-38543bd39e7bad.jpg",
+      "duplicates": [],
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "index": 30,
+      "source": "viber_image_2026-12-28_12-12-26-821.jpg",
+      "src": "/website/images/client/client-be42d0c3d6fd1e.jpg",
+      "duplicates": [],
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "index": 31,
+      "source": "viber_image_2026-12-28_12-12-26-845.jpg",
+      "src": "/website/images/client/client-6e6f441ee2fbe2.jpg",
+      "duplicates": [],
+      "width": 1600,
+      "height": 1222
+    },
+    {
+      "index": 32,
+      "source": "viber_image_2026-12-28_12-12-26-882.jpg",
+      "src": "/website/images/client/client-8ab313eb43de91.jpg",
+      "duplicates": [],
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "index": 33,
+      "source": "viber_image_2026-12-28_12-12-26-920.jpg",
+      "src": "/website/images/client/client-003c686c62037d.jpg",
+      "duplicates": [],
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "index": 34,
+      "source": "viber_image_2026-12-28_12-12-26-954.jpg",
+      "src": "/website/images/client/client-a3b70acd2afbaf.jpg",
+      "duplicates": [],
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "index": 35,
+      "source": "viber_image_2026-12-28_12-12-26-997.jpg",
+      "src": "/website/images/client/client-cb20ab646d6ce0.jpg",
+      "duplicates": [],
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "index": 36,
+      "source": "viber_image_2026-12-28_12-12-27-037.jpg",
+      "src": "/website/images/client/client-4912c07ac80a57.jpg",
+      "duplicates": [],
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "index": 37,
+      "source": "viber_image_2026-12-28_12-12-27-077.jpg",
+      "src": "/website/images/client/client-1b2301a2e7c3d6.jpg",
+      "duplicates": [],
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "index": 38,
+      "source": "viber_image_2026-12-28_12-12-27-151.jpg",
+      "src": "/website/images/client/client-cfc62088f9b41a.jpg",
+      "duplicates": [],
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "index": 39,
+      "source": "viber_image_2026-12-28_12-12-27-214.jpg",
+      "src": "/website/images/client/client-38651262faea55.jpg",
+      "duplicates": [],
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "index": 40,
+      "source": "viber_image_2026-12-28_12-12-27-336.jpg",
+      "src": "/website/images/client/client-324b7ad41e9fa1.jpg",
+      "duplicates": [],
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "index": 41,
+      "source": "viber_image_2026-12-28_12-12-27-429.jpg",
+      "src": "/website/images/client/client-76e44c90a7b8af.jpg",
+      "duplicates": [],
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "index": 42,
+      "source": "viber_image_2026-12-28_12-14-03-483.jpg",
+      "src": "/website/images/client/client-ff1bfcf64dc1d6.jpg",
+      "duplicates": [],
+      "width": 1080,
+      "height": 1440
+    },
+    {
+      "index": 43,
+      "source": "viber_image_2026-12-28_12-14-03-500.jpg",
+      "src": "/website/images/client/client-b6229dc80e6a94.jpg",
+      "duplicates": [],
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "index": 44,
+      "source": "viber_image_2026-12-28_12-14-03-515.jpg",
+      "src": "/website/images/client/client-4d955698647a4b.jpg",
+      "duplicates": [],
+      "width": 1080,
+      "height": 1440
+    },
+    {
+      "index": 45,
+      "source": "viber_image_2026-12-28_12-14-03-532.jpg",
+      "src": "/website/images/client/client-4ae8017bd99d33.jpg",
+      "duplicates": [],
+      "width": 1080,
+      "height": 1291
+    },
+    {
+      "index": 46,
+      "source": "viber_image_2026-12-28_12-14-03-565.jpg",
+      "src": "/website/images/client/client-bea1ce7a0d26d5.jpg",
+      "duplicates": [],
+      "width": 1170,
+      "height": 1128
+    },
+    {
+      "index": 47,
+      "source": "viber_image_2026-12-28_12-14-03-582.jpg",
+      "src": "/website/images/client/client-68bdf87b007cd1.jpg",
+      "duplicates": [],
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "index": 48,
+      "source": "viber_image_2026-12-28_12-14-03-598.jpg",
+      "src": "/website/images/client/client-5385e7b9aa82c9.jpg",
+      "duplicates": [],
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "index": 49,
+      "source": "viber_image_2026-12-28_12-14-21-560.jpg",
+      "src": "/website/images/client/client-6077bf0bb94244.jpg",
+      "duplicates": [],
+      "width": 900,
+      "height": 1600
+    },
+    {
+      "index": 51,
+      "source": "viber_image_2026-12-28_12-14-21-783.jpg",
+      "src": "/website/images/client/client-cc093a61161128.jpg",
+      "duplicates": [],
+      "width": 959,
+      "height": 1167
+    },
+    {
+      "index": 52,
+      "source": "viber_image_2026-12-28_12-18-23-841.jpg",
+      "src": "/website/images/client/client-235342e64a099b.jpg",
+      "duplicates": [],
+      "width": 1280,
+      "height": 1600
+    },
+    {
+      "index": 53,
+      "source": "viber_image_2026-12-28_12-18-23-858.jpg",
+      "src": "/website/images/client/client-475b1f68ed4d9c.jpg",
+      "duplicates": [],
+      "width": 1080,
+      "height": 1393
+    },
+    {
+      "index": 54,
+      "source": "viber_image_2026-12-28_12-18-24-463.jpg",
+      "src": "/website/images/client/client-492cb562c64485.jpg",
+      "duplicates": [],
+      "width": 1080,
+      "height": 1440
+    },
+    {
+      "index": 55,
+      "source": "viber_image_2026-12-28_12-18-26-318.jpg",
+      "src": "/website/images/client/client-1178e47da8563e.jpg",
+      "duplicates": [],
+      "width": 1080,
+      "height": 1394
+    },
+    {
+      "index": 56,
+      "source": "viber_image_2026-12-28_12-18-28-896.jpg",
+      "src": "/website/images/client/client-b12f1e334b7412.jpg",
+      "duplicates": [],
+      "width": 921,
+      "height": 1145
+    },
+    {
+      "index": 57,
+      "source": "viber_image_2026-12-28_12-18-28-922.jpg",
+      "src": "/website/images/client/client-272f8d3c01e85d.jpg",
+      "duplicates": [],
+      "width": 802,
+      "height": 1002
+    },
+    {
+      "index": 58,
+      "source": "viber_image_2026-12-28_12-18-28-947.jpg",
+      "src": "/website/images/client/client-a5fab0ecdf5f7f.jpg",
+      "duplicates": [],
+      "width": 1440,
+      "height": 1440
+    },
+    {
+      "index": 59,
+      "source": "viber_image_2026-12-28_12-18-29-039.jpg",
+      "src": "/website/images/client/client-e694e15dcf70fa.jpg",
+      "duplicates": [],
+      "width": 959,
+      "height": 1170
+    }
+  ],
+  "excluded": [
+    {
+      "source": "viber_image_2026-12-28_12-14-21-588.jpg",
+      "reason": "The photograph contains an embedded 3,600,000 price, outside the requested provisional range."
+    }
+  ],
+  "products": [
+    {
+      "slug": "ulaan-durlal",
+      "sourceFiles": [
+        "viber_image_2026-12-28_12-14-03-483.jpg",
+        "viber_image_2026-12-28_12-10-45-201.jpg",
+        "viber_image_2026-12-28_12-14-03-500.jpg"
+      ],
+      "draftPrice": 450000
+    },
+    {
+      "slug": "yagaan-duet",
+      "sourceFiles": [
+        "viber_image_2026-12-28_12-14-03-532.jpg",
+        "viber_image_2026-12-28_12-10-45-271.jpg"
+      ],
+      "draftPrice": 395000
+    },
+    {
+      "slug": "solongon-muruudul",
+      "sourceFiles": ["viber_image_2026-12-28_12-18-24-463.jpg"],
+      "draftPrice": 390000
+    },
+    {
+      "slug": "yagaan-satin",
+      "sourceFiles": ["viber_image_2026-12-28_12-12-26-845.jpg"],
+      "draftPrice": 350000
+    },
+    {
+      "slug": "lime-yagaan",
+      "sourceFiles": ["viber_image_2026-12-28_12-18-28-947.jpg"],
+      "draftPrice": 340000
+    },
+    {
+      "slug": "tsagaan-ineemseglel",
+      "sourceFiles": ["viber_image_2026-12-28_12-02-06-310.jpg"],
+      "draftPrice": 220000
+    },
+    {
+      "slug": "nil-yagaan-muruudul",
+      "sourceFiles": ["viber_image_2026-12-28_12-02-06-327.jpg"],
+      "draftPrice": 230000
+    },
+    {
+      "slug": "sarnain-uul",
+      "sourceFiles": [
+        "viber_image_2026-12-28_12-02-06-825.jpg",
+        "viber_image_2026-12-28_12-02-06-362.jpg"
+      ],
+      "draftPrice": 280000
+    },
+    {
+      "slug": "lavandan-ayalguu",
+      "sourceFiles": ["viber_image_2026-12-28_12-02-06-378.jpg"],
+      "draftPrice": 295000
+    },
+    {
+      "slug": "yagaan-huslen",
+      "sourceFiles": ["viber_image_2026-12-28_12-02-06-857.jpg"],
+      "draftPrice": 320000
+    },
+    {
+      "slug": "shuniin-nil",
+      "sourceFiles": ["viber_image_2026-12-28_12-02-06-882.jpg"],
+      "draftPrice": 300000
+    },
+    {
+      "slug": "tsenher-tenger",
+      "sourceFiles": ["viber_image_2026-12-28_12-10-45-237.jpg"],
+      "draftPrice": 420000
+    },
+    {
+      "slug": "yagaan-tansag",
+      "sourceFiles": ["viber_image_2026-12-28_12-10-45-908.jpg"],
+      "draftPrice": 380000
+    },
+    {
+      "slug": "gun-tsenher",
+      "sourceFiles": ["viber_image_2026-12-28_12-10-45-981.jpg"],
+      "draftPrice": 430000
+    },
+    {
+      "slug": "solongon-bayar",
+      "sourceFiles": ["viber_image_2026-12-28_12-10-46-106.jpg"],
+      "draftPrice": 330000
+    },
+    {
+      "slug": "solongon-sags",
+      "sourceFiles": ["viber_image_2026-12-28_12-10-46-139.jpg"],
+      "draftPrice": 350000
+    },
+    {
+      "slug": "ungu-duuren",
+      "sourceFiles": ["viber_image_2026-12-28_12-12-26-396.jpg"],
+      "draftPrice": 300000
+    },
+    {
+      "slug": "chavgan-duulal",
+      "sourceFiles": [
+        "viber_image_2026-12-28_12-12-26-512.jpg",
+        "viber_image_2026-12-28_12-12-26-635.jpg"
+      ],
+      "draftPrice": 450000
+    },
+    {
+      "slug": "sarnain-zurh",
+      "sourceFiles": ["viber_image_2026-12-28_12-12-26-557.jpg"],
+      "draftPrice": 450000
+    },
+    {
+      "slug": "intooriin-tuya",
+      "sourceFiles": [
+        "viber_image_2026-12-28_12-12-26-702.jpg",
+        "viber_image_2026-12-28_12-12-26-597.jpg",
+        "viber_image_2026-12-28_12-12-26-954.jpg"
+      ],
+      "draftPrice": 390000
+    },
+    {
+      "slug": "tsagaan-huree",
+      "sourceFiles": ["viber_image_2026-12-28_12-12-26-734.jpg"],
+      "draftPrice": 420000
+    },
+    {
+      "slug": "erveehein-ayalguu",
+      "sourceFiles": [
+        "viber_image_2026-12-28_12-12-26-821.jpg",
+        "viber_image_2026-12-28_12-12-26-882.jpg",
+        "viber_image_2026-12-28_12-12-26-920.jpg"
+      ],
+      "draftPrice": 410000
+    },
+    {
+      "slug": "royal-blue",
+      "sourceFiles": [
+        "viber_image_2026-12-28_12-12-26-668.jpg",
+        "viber_image_2026-12-28_12-14-03-565.jpg"
+      ],
+      "draftPrice": 440000
+    },
+    {
+      "slug": "vaniliin-uul",
+      "sourceFiles": ["viber_image_2026-12-28_12-12-26-997.jpg"],
+      "draftPrice": 350000
+    },
+    {
+      "slug": "hairiin-zahia",
+      "sourceFiles": [
+        "viber_image_2026-12-28_12-10-46-069.jpg",
+        "viber_image_2026-12-28_12-12-27-037.jpg"
+      ],
+      "draftPrice": 425000
+    },
+    {
+      "slug": "tsagaan-zurh",
+      "sourceFiles": ["viber_image_2026-12-28_12-12-27-077.jpg"],
+      "draftPrice": 440000
+    },
+    {
+      "slug": "tanii-useg",
+      "sourceFiles": [
+        "viber_image_2026-12-28_12-12-27-151.jpg",
+        "viber_image_2026-12-28_12-12-27-214.jpg",
+        "viber_image_2026-12-28_12-12-27-336.jpg",
+        "viber_image_2026-12-28_12-14-21-560.jpg"
+      ],
+      "draftPrice": 450000
+    },
+    {
+      "slug": "dursamjit-too",
+      "sourceFiles": ["viber_image_2026-12-28_12-12-27-429.jpg"],
+      "draftPrice": 450000
+    },
+    {
+      "slug": "pastel-jargal",
+      "sourceFiles": ["viber_image_2026-12-28_12-14-03-515.jpg"],
+      "draftPrice": 340000
+    },
+    {
+      "slug": "ungut-bayar",
+      "sourceFiles": ["viber_image_2026-12-28_12-14-03-582.jpg"],
+      "draftPrice": 430000
+    },
+    {
+      "slug": "chavgan-tansag",
+      "sourceFiles": ["viber_image_2026-12-28_12-18-23-841.jpg"],
+      "draftPrice": 360000
+    },
+    {
+      "slug": "yagaan-latte",
+      "sourceFiles": ["viber_image_2026-12-28_12-18-23-858.jpg"],
+      "draftPrice": 370000
+    },
+    {
+      "slug": "bayariin-hemnel",
+      "sourceFiles": ["viber_image_2026-12-28_12-18-26-318.jpg"],
+      "draftPrice": 355000
+    },
+    {
+      "slug": "yagaan-simfoni",
+      "sourceFiles": ["viber_image_2026-12-28_12-18-28-896.jpg"],
+      "draftPrice": 365000
+    },
+    {
+      "slug": "tsagaan-salkhi",
+      "sourceFiles": ["viber_image_2026-12-28_12-18-28-922.jpg"],
+      "draftPrice": 290000
+    },
+    {
+      "slug": "nogoon-amisgal",
+      "sourceFiles": ["viber_image_2026-12-28_12-18-29-039.jpg"],
+      "draftPrice": 300000
+    },
+    {
+      "slug": "nogoon-bayar",
+      "sourceFiles": ["viber_image_2026-12-28_12-08-01-955.jpg"],
+      "draftPrice": 220000
+    },
+    {
+      "slug": "bayariin-gatsuur",
+      "sourceFiles": ["viber_image_2026-12-28_12-10-45-311.jpg"],
+      "draftPrice": 290000
+    },
+    {
+      "slug": "shilmuust-ayalguu",
+      "sourceFiles": ["viber_image_2026-12-28_12-10-45-349.jpg"],
+      "draftPrice": 320000
+    },
+    {
+      "slug": "ulaan-tuuz",
+      "sourceFiles": ["viber_image_2026-12-28_12-10-45-386.jpg"],
+      "draftPrice": 310000
+    },
+    {
+      "slug": "tsasan-hemnel",
+      "sourceFiles": ["viber_image_2026-12-28_12-10-45-424.jpg"],
+      "draftPrice": 330000
+    }
+  ]
+}

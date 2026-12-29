@@ -1,0 +1,11 @@
+[Unit]
+Description=Starter conditional maintenance reboot after updates
+After=network-online.target docker.service
+Wants=network-online.target
+ConditionPathExists=/run/reboot-required
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 -B /usr/local/lib/starter-monitoring/reboot.py --apply
+UMask=0077
+TimeoutStartSec=90

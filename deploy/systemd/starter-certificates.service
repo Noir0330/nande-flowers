@@ -1,0 +1,10 @@
+[Unit]
+Description=Automatically renew Starter TLS and reload Nginx
+Requires=docker.service
+After=docker.service
+
+[Service]
+Type=oneshot
+UMask=0077
+ExecStart=/bin/bash /srv/starter/app/deploy/renew-certificates.sh
+TimeoutStartSec=3600

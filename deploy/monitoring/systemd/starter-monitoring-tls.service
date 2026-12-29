@@ -1,0 +1,10 @@
+[Unit]
+Description=Renew Starter monitoring certificate
+After=docker.service network-online.target
+ConditionPathExists=/etc/starter/monitoring/nginx/dashboard.conf
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 -B /usr/local/lib/starter-monitoring/publish.py --renew
+UMask=0077
+TimeoutStartSec=600

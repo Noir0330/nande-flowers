@@ -1,0 +1,571 @@
+/* The original theme is kept outside Tailwind layers so utilities cannot restyle it. */
+@import "@fontsource-variable/source-serif-4/wght.css";
+@import "@fontsource-variable/source-serif-4/wght-italic.css";
+@import "tailwindcss/theme" layer(theme);
+@import "tailwindcss/utilities" layer(utilities) source(none);
+@import "./settings.css";
+
+@source "../../../components/ui/button.tsx";
+@source "../../../components/ui/input.tsx";
+@source "../../../components/ui/textarea.tsx";
+@source "../../../components/ui/responsive-dialog.tsx";
+
+@theme inline {
+  --color-background: var(--dialog-background);
+  --color-foreground: var(--dialog-foreground);
+  --color-card: var(--dialog-background);
+  --color-card-foreground: var(--dialog-foreground);
+  --color-border: var(--dialog-border);
+  --color-input: var(--dialog-border);
+  --color-ring: var(--dialog-foreground);
+  --color-muted: #efefef;
+  --color-muted-foreground: #686868;
+  --color-primary: var(--dialog-foreground);
+  --color-primary-foreground: var(--dialog-background);
+  --font-serif: "PT Serif", serif;
+}
+
+/* Match the source header before hydration; ResizeObserver maintains its measured height. */
+:root {
+  --header-height: 46px;
+}
+
+@media screen and (min-width: 700px) {
+  :root { --header-height: 73px; }
+}
+
+@media screen and (min-width: 1000px) {
+  :root { --header-height: 136px; }
+
+  .website .header {
+    --website-logo-spacing: 1.5rem;
+    padding-block-start: var(--website-logo-spacing);
+    row-gap: var(--website-logo-spacing);
+  }
+}
+
+.website {
+  --dialog-background: #fff;
+  --dialog-foreground: #1c1c1c;
+  --dialog-border: #ddd;
+  --radius-md: 0;
+}
+
+.website :focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 5px;
+}
+
+.website .header__secondary-nav :is(button, a) {
+  display: flex;
+  position: relative;
+}
+
+/* Keep the supplied wordmark silhouette; display it in white over photography. */
+.website .header__logo-image--transparent {
+  filter: brightness(0) invert(1);
+}
+
+.website .website-badged-menu-link {
+  white-space: nowrap;
+}
+
+@media screen and (min-width: 1000px) {
+  .website .mega-menu__linklist {
+    flex-shrink: 0;
+    flex-wrap: nowrap;
+  }
+
+  /* Let promo images give up space before a navigation column drops below the others. */
+  .website .mega-menu__promo,
+  .website .mega-menu__promo > * {
+    min-width: 0;
+  }
+
+  .website .mega-menu__promo img {
+    width: 100%;
+    aspect-ratio: 1;
+    object-fit: cover;
+  }
+}
+
+.website-cart-count {
+  position: absolute;
+  top: -8px;
+  right: -9px;
+  min-width: 17px;
+  height: 17px;
+  padding-inline: 3px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #1c1c1c;
+  color: #fff;
+  border: 1px solid #fff;
+  font: 10px/1 Arial, sans-serif;
+}
+
+.website [hidden] {
+  display: none !important;
+}
+
+.website-slideshow {
+  --background: 0 0 0;
+  --slideshow-progress-duration: 5s;
+  --slideshow-progress-play-state: running;
+  background-color: #000;
+  touch-action: pan-y pinch-zoom;
+  user-select: none;
+  cursor: grab;
+}
+
+.website-slideshow:active {
+  cursor: grabbing;
+}
+
+.website-hero-media {
+  --content-over-media-content-max-width: 780px;
+  --content-over-media-gradient-overlay: linear-gradient(180deg, rgba(0,0,0,.3), rgba(0,0,0,.04) 45%, rgba(0,0,0,.4));
+}
+
+.website-hero-content,
+.website-hero-dots {
+  --text-color: 255 255 255;
+  --border-color: var(--text-color) / .15;
+  color: #fff;
+}
+
+.website-hero-button {
+  --button-background: 255 255 255;
+  --button-outline-color: 255 255 255;
+  --button-text-color: 0 0 0;
+}
+
+.website .page-dots button {
+  cursor: pointer;
+}
+
+.website fieldset.page-dots {
+  border: 0;
+  margin: 0;
+  padding: 0;
+  min-inline-size: 0;
+}
+
+/* Overlapping grid slides keep the tallest item in flow, so content never jumps. */
+.website .website-fade-carousel {
+  min-width: 0;
+  overflow: hidden;
+  touch-action: pan-y pinch-zoom;
+  cursor: grab;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.website .website-fade-carousel:active {
+  cursor: grabbing;
+}
+
+.website .website-fade-carousel > * {
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(1rem);
+  pointer-events: none;
+  transition: opacity .35s ease, transform .35s ease, visibility .35s;
+}
+
+.website .website-fade-carousel > .is-selected {
+  opacity: 1;
+  visibility: visible;
+  transform: none;
+  pointer-events: auto;
+  transition: none;
+  animation: website-carousel-enter .35s ease;
+}
+
+@keyframes website-carousel-enter {
+  from {
+    opacity: 0;
+    transform: translateY(-1rem);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .website .website-fade-carousel > *,
+  .website .website-fade-carousel > .is-selected {
+    animation: none;
+    transition: none;
+    transform: none;
+  }
+}
+
+.website .slideshow .page-dots .circular-progress {
+  position: absolute;
+  inset: -1px;
+  width: 8px;
+  height: 8px;
+}
+
+.website-collection-carousel {
+  scrollbar-width: none;
+}
+
+.website .collection-card .content-over-media {
+  --content-over-media-overlay: 0 0 0 / 0;
+}
+
+.website .footer .form .input {
+  height: auto;
+}
+
+.website .footer .form .button,
+.website-dialog .button {
+  border-radius: 0;
+  height: auto;
+}
+
+.website-dialog {
+  --dialog-background: #fff;
+  --dialog-foreground: #1c1c1c;
+  --dialog-border: #ddd;
+  --text-color: 28 28 28;
+  --border-color: 221 221 221;
+  --button-background: 28 28 28;
+  --button-text-color: 255 255 255;
+  --radius-md: 0;
+  border-radius: 0;
+  background: #fff;
+  color: #1c1c1c;
+  font-family: var(--text-font-family);
+}
+
+.website-dialog-body {
+  padding: 1.5rem;
+}
+
+.website-dialog .input {
+  height: auto;
+}
+
+.website-menu-dialog {
+  inset: 0;
+  width: 100%;
+  max-width: none;
+  height: 100dvh;
+  max-height: 100dvh;
+}
+
+.website-menu-dialog header img {
+  width: 125px;
+  height: auto;
+}
+
+.website-mobile-navigation > a,
+.website-mobile-navigation > details > summary {
+  display: block;
+  padding-block: 1.25rem;
+  border-bottom: 1px solid #ddd;
+}
+
+.website-mobile-navigation > details > summary {
+  cursor: pointer;
+}
+
+.website-mobile-groups {
+  display: grid;
+  gap: 2rem;
+  padding-block: 1.5rem;
+}
+
+@media screen and (max-width: 699px) {
+  #shopify-section-template--31224625594751__collection-list [data-phone-layout="stack"] .website-collection-carousel {
+    display: grid;
+    gap: .75rem;
+    overflow: visible;
+    margin-inline: 0;
+    padding-inline: 0;
+    scroll-snap-type: none;
+  }
+}
+
+/* Shared collection and product templates retain the source theme's DOM classes. */
+.website .website-product-list {
+  --product-list-max-items-per-row-allowed: 99;
+  --product-list-items-per-row: 2;
+  --product-list-horizontal-spacing-factor: 1;
+  --product-list-vertical-spacing-factor: 1;
+}
+
+.website .website-product-list .product-card__image {
+  width: 100%;
+  aspect-ratio: 1140 / 1570;
+  object-fit: cover;
+}
+
+.website-product-page {
+  --product-grid: "product-gallery" "product-info" / minmax(0, 1fr);
+}
+
+.website-product-page .product-gallery__media img {
+  width: 100%;
+  height: auto;
+}
+
+.website-product-info {
+  grid-area: product-info;
+  min-width: 0;
+}
+
+.website-product-form {
+  display: flow-root;
+}
+
+.website-product-form fieldset {
+  border: 0;
+  padding: 0;
+  margin: 0;
+  min-inline-size: 0;
+}
+
+.website-product-form legend {
+  margin-bottom: .625rem;
+}
+
+.website-product-form .block-swatch {
+  cursor: pointer;
+}
+
+.website-product-form .input {
+  height: auto;
+}
+
+.website .website-add-cart {
+  width: 100%;
+  height: auto;
+  border-radius: 0;
+}
+
+.website .website-quantity,
+.website-dialog .website-quantity {
+  justify-self: start;
+  width: max-content;
+}
+
+.website .website-quantity input,
+.website-dialog .website-quantity input {
+  width: 2.5rem;
+  height: 100%;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  text-align: center;
+}
+
+.website-quantity button:not(:disabled) {
+  cursor: pointer;
+}
+
+.website-quantity button:disabled {
+  opacity: .4;
+}
+
+.website-cart-content {
+  display: grid;
+  gap: 2rem;
+}
+
+.website-cart-empty {
+  justify-items: center;
+  padding-block: 2rem 4rem;
+}
+
+.website-cart-table {
+  width: 100%;
+  text-align: start;
+}
+
+.website-cart-table th {
+  padding-bottom: .75rem;
+  font-weight: 400;
+  text-align: start;
+}
+
+.website-cart-table td {
+  padding-block: 1rem;
+  border-block: 1px solid rgb(var(--border-color));
+}
+
+.website-cart-table td:first-child {
+  padding-inline-end: 1.5rem;
+}
+
+.website-cart-table :is(th, td):nth-child(2) {
+  width: 10rem;
+  text-align: center;
+}
+
+.website-cart-table :is(th, td):last-child {
+  width: 12rem;
+  text-align: end;
+}
+
+.website-cart-table .line-item {
+  --line-item-media-width: 7.5rem;
+}
+
+.website-cart-table .line-item__media img {
+  width: 100%;
+  aspect-ratio: 1140 / 1570;
+  object-fit: cover;
+}
+
+.website-cart-product-info {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.website-cart-gift-note {
+  white-space: pre-wrap;
+}
+
+.website-cart-quantity-controls {
+  justify-items: center;
+}
+
+.website-cart-mobile-label {
+  display: none;
+}
+
+.website .website-cart-message {
+  min-height: 8rem;
+  height: auto;
+  border-radius: 0;
+}
+
+.website-cart-summary {
+  text-align: end;
+}
+
+.website-cart-care-note {
+  padding-top: 1rem;
+  border-top: 1px solid rgb(var(--border-color));
+}
+
+@media screen and (max-width: 699px) {
+  .website-cart-table,
+  .website-cart-table tbody {
+    display: block;
+  }
+  .website-cart-table thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+  .website-cart-table tbody tr {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.25rem;
+    padding-block: 1.5rem;
+    border-bottom: 1px solid rgb(var(--border-color));
+  }
+  .website-cart-table td {
+    padding: 0;
+    border: 0;
+  }
+  .website-cart-table td:first-child {
+    grid-column: 1 / -1;
+    padding: 0;
+  }
+  .website-cart-table td:nth-child(2),
+  .website-cart-table td:last-child {
+    width: auto;
+  }
+  .website-cart-table .line-item {
+    --line-item-media-width: 90px;
+    column-gap: 1rem;
+  }
+  .website-cart-quantity-controls {
+    justify-items: start;
+  }
+  .website-cart-line-total {
+    align-self: center;
+  }
+  .website-cart-mobile-label {
+    display: block;
+    margin-bottom: .5rem;
+  }
+}
+
+.website-information-page {
+  padding-bottom: var(--section-vertical-spacing);
+}
+
+/* Preserve the three source pages' distinct hero sizes and gallery compositions. */
+.website-showcase-hero {
+  background: #000;
+}
+
+.website-showcase-gallery {
+  --media-grid-row-height: 200px;
+  --media-grid-gap: 1rem;
+}
+
+[data-gallery-layout="columns"] .website-showcase-gallery {
+  --media-grid-row-height: 180px;
+  --media-grid-gap: 1.5rem;
+}
+
+.website-showcase-image {
+  --content-over-media-overlay: 0 0 0 / 0;
+}
+
+@media screen and (min-width: 700px) {
+  .website-showcase-gallery { --media-grid-row-height: 400px; }
+  [data-gallery-layout="columns"] .website-showcase-gallery { --media-grid-row-height: 290px; }
+}
+
+@media screen and (min-width: 1150px) {
+  .website-showcase-gallery { --media-grid-gap: 1.25rem; }
+  [data-gallery-layout="columns"] .website-showcase-gallery { --media-grid-gap: 1.875rem; }
+}
+
+.website-information-grid {
+  display: grid;
+  gap: 2rem;
+  align-items: center;
+}
+
+.website-information-grid > img {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+.website-journal-image {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+}
+
+.website-article-body {
+  margin-top: 2.5rem;
+}
+
+@media screen and (min-width: 1000px) {
+  .website .website-product-list { --product-list-items-per-row: 3; }
+  .website-product-page {
+    --product-grid: "product-gallery product-info" / minmax(0, .65fr) minmax(0, .35fr);
+  }
+  .website-information-grid {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 4rem;
+  }
+}

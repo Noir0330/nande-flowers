@@ -1,0 +1,10 @@
+[Unit]
+Description=Starter paired database and object storage backup
+Requires=docker.service
+After=docker.service
+
+[Service]
+Type=oneshot
+UMask=0077
+ExecStart=/usr/local/sbin/starter-deploy --backup
+TimeoutStartSec=3600
