@@ -8,6 +8,7 @@ import {
   collections,
   formatPrice,
   getProduct,
+  getRecommendedProducts,
   informationPages,
   products,
 } from "../data/catalog";
@@ -36,6 +37,7 @@ import {
   restoreCartMessage,
   updateCartQuantity,
 } from "./cart";
+import { filterSearchProducts, searchCatalog, searchPrice } from "./search";
 
 const gift: CartItem = {
   productSlug: products[0].slug,
@@ -229,6 +231,74 @@ test("collections reference known products with valid variants and local images"
       assert.ok(existsSync(path.join(process.cwd(), "public", src.slice(1))), src);
     }
   }
+});
+
+test("recommendations stay within the client catalog and exclude the current product", () => {
+  for (const product of products) {
+    const recommended = getRecommendedProducts(product.slug, 6);
+    assert.equal(recommended.length, 6);
+    assert.equal(new Set(recommended.map((item) => item.slug)).size, 6);
+    assert.ok(recommended.every((item) => item.slug !== product.slug && getProduct(item.slug)));
+    assert.equal(recommended[0].kind, product.kind);
+  }
+  assert.deepEqual(getRecommendedProducts("unknown-product"), []);
+  assert.deepEqual(getRecommendedProducts(products[0].slug, 0), []);
+});
+
+test("public search matches titles, descriptions and Mongolian/English rose queries", () => {
+  assert.deepEqual(searchCatalog("   "), {
+    products: [],
+    collections: [],
+    pages: [],
+    articles: [],
+  });
+  assert.equal(searchCatalog(products[0].title).products[0].slug, products[0].slug);
+  assert.ok(
+    searchCatalog("улаан тууз").products.some((product) => product.slug === "ulaan-durlal"),
+  );
+  assert.deepEqual(searchCatalog("  САРНАЙ  "), searchCatalog("rose"));
+  assert.ok(searchCatalog("арчил").pages.some((page) => page.slug === "care-guide"));
+  assert.ok(
+    searchCatalog("арчил").articles.some((article) => article.slug === "tsetsgiin-archilgaa"),
+  );
+  assert.deepEqual(searchCatalog("zzzz-no-match"), {
+    products: [],
+    collections: [],
+    pages: [],
+    articles: [],
+  });
+});
+
+test("search price sorting and filters keep catalog prices and order intact", () => {
+  const original = products.map((product) => product.slug);
+  const filtered = filterSearchProducts(products, {
+    min: 300000,
+    max: 350000,
+    sort: "price-ascending",
+  });
+  const prices = filtered.map((product) => product.variants[0].price);
+  assert.ok(prices.length > 0 && prices.every((price) => price >= 300000 && price <= 350000));
+  assert.deepEqual(
+    prices,
+    [...prices].sort((a, b) => a - b),
+  );
+  assert.ok(
+    filterSearchProducts(products, { kind: "plant" }).every((product) => product.kind === "plant"),
+  );
+  assert.deepEqual(filterSearchProducts(products, { min: 900000 }), []);
+  const descending = filterSearchProducts(products, {
+    min: 300000,
+    max: 350000,
+    sort: "price-descending",
+  }).map((product) => product.variants[0].price);
+  assert.deepEqual(descending, [...prices].reverse());
+  assert.deepEqual(
+    products.map((product) => product.slug),
+    original,
+  );
+  assert.equal(searchPrice("220000"), 220000);
+  for (const value of ["", "-1", "1.5", "NaN", "Infinity", "9007199254740992"])
+    assert.equal(searchPrice(value), undefined);
 });
 
 test("showcase pages retain the distinct section compositions from the supplied HTML", () => {

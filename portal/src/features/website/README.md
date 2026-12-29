@@ -70,7 +70,56 @@ with a visible explanation; delivery/care links lead to information pages.
 products, Mongolian copy, internal links, showcase layouts and image provenance.
 Use browser checks for desktop/mobile layout and menu → collection → product → cart.
 
+## Product detail and recommendations
+
+`ProductGallery` retains the source desktop stacked images and 56px thumbnails on
+the left. Thumbnails remain visible even for a single-image product, stick while
+scrolling, and follow the visible image. Mobile uses native swipe/scroll snapping,
+dots and adaptive image height. The supplied circular plus cursor opens the shared
+`ImageLightbox`, built with the existing Radix dialog primitives. It fills the
+viewport with an uncropped image and the reference's three bottom circular controls.
+Product and showcase gallery images share this viewer: arrows, Escape, focus return,
+background click to close, swipe navigation, click-to-zoom, pan and touch pinch are
+supported. Scroll locking and focus trapping remain handled by Radix. Transitions
+honor reduced motion.
+
+## Public search
+
+`HeaderSearch` opens a full-width panel directly below the measured header, with a
+dimmed page backdrop and product/collection/page tabs. The same local index in
+`lib/search.ts` powers predictive results and `/search?q=...`. Search covers titles
+and descriptions, normalizes Mongolian text and supports common English flower
+queries such as “rose”. No search API is required.
+
+The static `/search` route reads its query string inside a Suspense-wrapped client
+screen. Products, articles and pages have separate tabs. Product type, price bounds
+and price sorting are reflected in the URL so Back/Forward and shared links retain
+the selection. Inventory is unknown: the sidebar uses the existing product kinds
+and prices rather than inventing stock availability. Empty, unmatched and invalid
+price-range states are handled locally. Public search components and styles do not
+use admin search or authentication.
+
+Product information sticks within its column and accounts for content taller than
+the viewport. After the primary buy button scrolls above the viewport, a second
+button appears at the top on desktop and bottom on mobile. Both submit the same
+form, preserving the selected variant, quantity and optional gift message.
+
+`ProductCarousel` reuses `ProductCard` for related client products. The shared
+`useScrollCarousel` hook provides native touch scrolling, mouse dragging, arrows
+and keyboard access; dragging a link does not accidentally open it. Related items
+exclude the current product and prefer the same kind/collections. Detail and
+collection pages also share `FeaturedProductCollections`, with Mongolian tabs for
+the existing featured bouquets and flower baskets. Transitions honor reduced motion.
+
 ## Brand and typography
+
+`styles/brand.css` contains the public-only burgundy palette sampled from the
+client's `Downloads/logo.jpg`: highlight `#5D0E23`, primary `#4C091B`, middle
+`#3A0412` and deep `#200109`. The announcement bar uses the unchanged supplied
+artwork at `public/website/brand/nande-artwork.jpg`, aligned to its lettering-free
+upper edge. Primary buttons use the sampled gradient; outline buttons, active
+tabs, new badges and controls reuse the same palette. Admin theme tokens remain
+independent.
 
 The public language is Mongolian (`lang="mn"`), with shared UI copy in `data/copy.ts`.
 PT Serif headings/navigation and Source Serif 4 body text are served locally and

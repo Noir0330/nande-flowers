@@ -3,12 +3,11 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
-import { Input } from "@/components/ui/input";
 import { ResponsiveDialog } from "@/components/ui/responsive-dialog";
 import assets from "../data/assets.json";
-import { websiteSearchItems } from "../data/catalog";
 import { websiteCopy } from "../data/copy";
 import navigation from "../data/navigation.json";
+import { HeaderSearch } from "./HeaderSearch";
 import { useWebsiteCart } from "./WebsiteCartProvider";
 import { WebsiteIcon } from "./WebsiteIcon";
 import { WebsiteImage } from "./WebsiteImage";
@@ -151,7 +150,6 @@ export function WebsiteHeader() {
   const pathname = usePathname();
   const { count } = useWebsiteCart();
   const [dialog, setDialog] = useState<HeaderDialog>(null);
-  const [search, setSearch] = useState("");
 
   useEffect(() => {
     if (pathname) {
@@ -200,11 +198,6 @@ export function WebsiteHeader() {
     return () => observer.disconnect();
   }, []);
 
-  const searchResults = search.trim()
-    ? websiteSearchItems
-        .filter((item) => item.title.toLowerCase().includes(search.trim().toLowerCase()))
-        .slice(0, 8)
-    : navigation.map((item) => ({ title: item.label, href: item.href }));
   const titles = {
     menu: websiteCopy.header.navigation,
     search: websiteCopy.header.search,
@@ -218,7 +211,9 @@ export function WebsiteHeader() {
         id="shopify-section-sections--31224625135999__header"
         className="shopify-section shopify-section-group-header-group shopify-section--header"
       >
-        <div className="header color-scheme color-scheme--scheme-2">
+        <div
+          className={`header color-scheme color-scheme--scheme-2${dialog === "search" ? " is-solid" : ""}`}
+        >
           <h1 className="header__logo">
             <Link
               prefetch={false}
@@ -318,20 +313,20 @@ export function WebsiteHeader() {
                   aria-label={count ? websiteCopy.header.cartLabel(count) : websiteCopy.header.cart}
                   onClick={() => closeMenus(headerRef.current)}
                 >
-                  <WebsiteIcon name="cart" />
-                  {count ? (
-                    <span className="website-cart-count" aria-hidden="true">
-                      {count}
-                    </span>
-                  ) : null}
+                  <WebsiteIcon name="cart" filled={count > 0} />
                 </Link>
               </li>
             </ul>
           </nav>
         </div>
       </header>
+      <HeaderSearch
+        open={dialog === "search"}
+        onClose={() => setDialog(null)}
+        anchorRef={headerRef}
+      />
       <ResponsiveDialog
-        open={dialog !== null}
+        open={dialog !== null && dialog !== "search"}
         onOpenChange={(open) => {
           if (!open) setDialog(null);
         }}
@@ -352,39 +347,6 @@ export function WebsiteHeader() {
         bodyClassName="website-dialog-body"
       >
         {dialog === "menu" ? <MobileNavigation onNavigate={() => setDialog(null)} /> : null}
-        {dialog === "search" ? (
-          <div className="v-stack gap-5">
-            <label htmlFor="website-search" className="h6">
-              {websiteCopy.header.searchPrompt}
-            </label>
-            <Input
-              id="website-search"
-              type="search"
-              className="input"
-              placeholder={websiteCopy.header.searchPlaceholder}
-              value={search}
-              onChange={(event) => setSearch(event.target.value)}
-            />
-            <ul
-              className="v-stack gap-4 unstyled-list"
-              aria-label={websiteCopy.header.searchResults}
-            >
-              {searchResults.map((item) => (
-                <li key={item.href}>
-                  <Link
-                    prefetch={false}
-                    href={item.href}
-                    className="link"
-                    onClick={() => setDialog(null)}
-                  >
-                    {item.title}
-                  </Link>
-                </li>
-              ))}
-            </ul>
-            {!searchResults.length ? <p>{websiteCopy.header.noResults}</p> : null}
-          </div>
-        ) : null}
         {dialog === "account" ? <p>{websiteCopy.header.accountUnavailable}</p> : null}
       </ResponsiveDialog>
     </>

@@ -1,3 +1,4 @@
+import { FeaturedProductCollections } from "../components/FeaturedProductCollections";
 import { PageHeading } from "../components/PageHeading";
 import { ProductGrid } from "../components/ProductGrid";
 import { type CatalogCollection, getProduct } from "../data/catalog";
@@ -28,6 +29,7 @@ export function CollectionScreen({ collection }: { collection: CatalogCollection
           </div>
         </div>
       </section>
+      <FeaturedProductCollections />
     </main>
   );
 }

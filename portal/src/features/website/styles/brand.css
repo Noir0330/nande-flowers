@@ -1,0 +1,88 @@
+/* Samples from Downloads/logo.jpg (1600 × 1600), upper artwork at y=3–8%.
+   Keep this public palette separate from the admin/shared component theme. */
+.website {
+  --website-brand-rgb: 76 9 27;          /* x=30%, y=3%: #4c091b */
+  --website-brand-highlight-rgb: 93 14 35; /* x=2%, y=3%: #5d0e23 */
+  --website-brand-mid-rgb: 58 4 18;       /* x=50%, y=3%: #3a0412 */
+  --website-brand-dark-rgb: 48 2 13;      /* x=70%, y=8%: #30020d */
+  --website-brand-deep-rgb: 32 1 9;       /* x=98%, y=3%: #200109 */
+  --website-brand: rgb(var(--website-brand-rgb));
+  --website-brand-gradient: linear-gradient(110deg,
+    rgb(var(--website-brand-highlight-rgb)) 0%,
+    rgb(var(--website-brand-rgb)) 30%,
+    rgb(var(--website-brand-mid-rgb)) 52%,
+    rgb(var(--website-brand-deep-rgb)) 100%);
+  --website-brand-hover-gradient: linear-gradient(110deg,
+    rgb(var(--website-brand-rgb)),
+    rgb(var(--website-brand-dark-rgb)) 55%,
+    rgb(var(--website-brand-deep-rgb)));
+}
+
+/* Use the original artwork itself here: top alignment keeps its lettering out of view. */
+.website .announcement-bar {
+  --background: var(--website-brand-rgb);
+  --text-color: 255 255 255;
+  background-color: rgb(var(--website-brand-deep-rgb));
+  background-image: url("/website/brand/nande-artwork.jpg");
+  background-size: 100% auto;
+  background-position: left top;
+  background-repeat: no-repeat;
+  color: #fff;
+}
+
+/* React Button and link/span buttons share the source theme's button treatment. */
+.website .button {
+  --button-background: var(--website-brand-rgb);
+  --button-outline-color: var(--website-brand-rgb);
+  --button-text-color: 255 255 255;
+  --initial-gradient: var(--website-brand-gradient);
+  --hover-gradient: var(--website-brand-hover-gradient);
+  background-color: transparent;
+  color: #fff;
+  border-color: var(--website-brand);
+}
+
+.website .button.button--outline {
+  --initial-gradient: linear-gradient(#fff, #fff);
+  --hover-gradient: var(--website-brand-gradient);
+  color: var(--website-brand);
+  border-color: var(--website-brand);
+}
+
+.website.features--button-transition .button:not([disabled]):hover {
+  color: #fff;
+  border-color: rgb(var(--website-brand-dark-rgb));
+}
+
+.website .badge--new {
+  background: rgb(var(--website-brand-rgb) / .08);
+  color: var(--website-brand);
+}
+
+.website .featured-collections-navigation > button[aria-current="true"] {
+  color: var(--website-brand);
+}
+
+.website .website-search-tabs > button[aria-selected="true"] {
+  --text-color: var(--website-brand-rgb);
+}
+
+.website .page-dots:not(.website-hero-dots) > button[aria-current="true"] {
+  color: var(--website-brand);
+}
+
+.website .circle-button { --circle-button-text-color: var(--website-brand-rgb); }
+
+.website :is(input[type="radio"], input[type="checkbox"]) {
+  accent-color: var(--website-brand);
+  --accent: var(--website-brand-rgb);
+}
+
+.website input:checked + .block-swatch {
+  border-color: var(--website-brand);
+  background: rgb(var(--website-brand-rgb) / .04);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .website .button { transition: none; }
+}

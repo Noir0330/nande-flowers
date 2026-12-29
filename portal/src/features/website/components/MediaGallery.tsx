@@ -1,8 +1,13 @@
-import type { CSSProperties } from "react";
+"use client";
+
+import { type CSSProperties, useState } from "react";
+import { websiteCopy } from "../data/copy";
 import type { ShowcaseGallery } from "../data/showcases";
+import { ImageLightbox } from "./ImageLightbox";
 import { WebsiteImage } from "./WebsiteImage";
 
 export function MediaGallery({ gallery, scheme }: { gallery: ShowcaseGallery; scheme: string }) {
+  const [zoom, setZoom] = useState<number | null>(null);
   return (
     <section
       id={gallery.id}
@@ -22,7 +27,7 @@ export function MediaGallery({ gallery, scheme }: { gallery: ShowcaseGallery; sc
               </div>
             ) : null}
             <div className="media-grid">
-              {gallery.images.map((image) => (
+              {gallery.images.map((image, index) => (
                 <div
                   key={image.asset.src}
                   className="media-grid__item"
@@ -33,20 +38,31 @@ export function MediaGallery({ gallery, scheme }: { gallery: ShowcaseGallery; sc
                     } as CSSProperties
                   }
                 >
-                  <div className="content-over-media color-scheme color-scheme--scheme-4 group website-showcase-image">
+                  <button
+                    type="button"
+                    aria-label={websiteCopy.product.zoomImage(index + 1)}
+                    onClick={() => setZoom(index)}
+                    className="content-over-media color-scheme color-scheme--scheme-4 group website-showcase-image website-gallery-image-button"
+                  >
                     <WebsiteImage
                       asset={image.asset}
                       alt={image.alt}
                       sizes={`(max-width: 699px) 100vw, ${image.columnSpan === 8 ? 840 : image.columnSpan === 4 ? 420 : 315}px`}
                       className="zoom-image group-hover:zoom"
                     />
-                  </div>
+                  </button>
                 </div>
               ))}
             </div>
           </div>
         </div>
       </div>
+      <ImageLightbox
+        images={gallery.images}
+        index={zoom}
+        onIndexChange={setZoom}
+        label={gallery.title || websiteCopy.product.chooseImage}
+      />
     </section>
   );
 }
